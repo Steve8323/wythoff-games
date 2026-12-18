@@ -14,4 +14,4 @@ python3 -BS source/orbits.py &&
 python3 -BS source/examples.py
 ```
 
-AI-assisted research preprint. Internal verification only. See the repository license for reuse.
+Research preprint. Internal verification only. See the repository license for reuse.

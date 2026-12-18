@@ -17,4 +17,4 @@ python3 -BS examples.py &&
 python3 -BS wythoff/apply.py wythoff/early.txt
 ```
 
-AI-assisted research preprint. Internal verification only. See the repository license for reuse.
+Research preprint. Internal verification only. See the repository license for reuse.
