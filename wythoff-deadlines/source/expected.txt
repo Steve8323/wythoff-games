@@ -1,0 +1,18 @@
+Wythoff. Artificial boundary example only
+Last shifted rank 28000
+Fills (shifted rank, gap) [(526, 520), (1369, 1363), (3576, 3570), (9354, 9348), (24481, 24475)]
+Holes at this cutoff [4, 9]
+Complete bands (wrong starts, change in total marks) [(10, 4), (13, 0), (14, 4), (17, 0), (18, 4), (21, 0), (22, 4), (25, 0)]
+Genuine game. One-hole theorem and prefix certificates
+Packet shapes tested for t=1..7 [0, 2, 2, 6, 10, 22, 42]
+Round 0 states 1280 edges 27008
+Round 1 states 479 edges 2451
+Round 2 states 346 edges 1370
+Round 3 states 247 edges 766
+Round 4 states 194 edges 548
+Only ordinary singletons survive, all classical bins retained
+2714 ordered prefixes through total 20, earlier 373 match, 3 needed longer windows
+Total 21 {'deadline': 741, 'tile theorem': 16, 'requires longer window in this test': 35}
+Earlier window statuses among 741 deadline successes {'PASS': 5, 'dep': 48, 'margin': 654, 'short': 34}
+D=4,5,6 min slack 11 15 21
+35 remaining prefixes and 16 cross-checks plus dependencies, 989 window certificates, all passed

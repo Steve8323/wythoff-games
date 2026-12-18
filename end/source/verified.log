@@ -1,0 +1,8 @@
+direct end-game starts 1960 winning moves 1835
+a 1 interior (1, 4) boundary L,R (3, 1) at 10^50+7 mate 161803398874989484820458683436563811772030917980588
+a 2 interior (1, 4) boundary L,R (11, 1) at 10^50+7 mate 241421356237309504880168872420969807856967187537712
+a 3 interior (3,) boundary L,R (12, 12) at 10^50+7 mate 30277563773199464655961063373524797312564828692264
+a 4 interior () boundary L,R (0, 0) at 10^50+7 mate 423606797749978969640917366873127623544061835961183
+independent axis sweep 1 2 3 through 1830
+independent axis sweep 2 3 1 through 1530
+independent axis sweep 4 1 1 through 930
