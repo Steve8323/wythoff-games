@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Structural theorem
 
-For a family of linear thresholds the exceptional entries in a fixed row eventually follow finitely many affine rules.
+For threshold (q−1)d+c with integers q≥2, c≥1, the columns where a row's Grundy value differs from the stone total eventually follow finitely many affine recurrences.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/orbits) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 

@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Constructive proof
 
-Switch between the lower Wythoff sequence and its complement. The losing heap sizes for the complement are one below odd-indexed Fibonacci numbers.
+With lower Wythoff removals under label A, the complement under B, and the mover choosing the next label, A loses only at 0 and B loses exactly at heaps F(2j+1)−1 for j≥0.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/beatty) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 

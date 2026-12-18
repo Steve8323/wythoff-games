@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Conditional theorems
 
-Two explicit inequalities exclude persistent failures under hypotheses on earlier positions. The unrestricted conjecture remains open.
+If all strict predecessors are ordered, a many-heap Wythoff list is eventually ordered when certified bound D₀ ≥ 4 and deadline B ≤ 15, or D₀ ≥ 3 and B ≤ 7.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/wythoff-deadlines) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 

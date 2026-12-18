@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Partial result
 
-A finite test certifies 3,653 lists of fixed heaps with the last two heaps unrestricted. A separate error bound allows any number of fixed heaps with at most 820 tokens each.
+For a finite reduction-closed family of fixed Wythoff heap lists, gaps eventually rise by one exactly when compatible finite windows pass a test. 3,653 lists pass.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/wythoff) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 

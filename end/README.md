@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Constructive proof
 
-For any fixed tolerance, a pair of growing gap sequences and finitely many exceptions determine optimal play on every finite row of heaps.
+In End-Wythoff with positive integer tolerance a, record gaps rise by a from a seed in each direction, and every exception has smaller pile at most 300(L+R+1).
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/end) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 
